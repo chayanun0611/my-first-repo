@@ -1,1 +1,3 @@
 # my-first-repo
+ตัวอย่างการสร้างmy-first-repo
+ตัวอย่างการสร้างmy-first-repo Chayanun
